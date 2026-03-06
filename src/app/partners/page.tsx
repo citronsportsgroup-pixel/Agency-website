@@ -154,7 +154,7 @@ export default function PartnersPage() {
           <Handshake size={48} className="text-accent mx-auto mb-6" />
           <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Become a Partner</h2>
           <p className="text-lg text-gray-300 mb-8">
-            Interested in partnering with Citron Sports Group? We&apos;re always looking for strategic collaborations.
+            Interested in partnering with Citron Sports Management Group? We&apos;re always looking for strategic collaborations.
           </p>
           <Link href="/contact" className="inline-flex items-center gap-2 bg-accent text-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-accent-light transition-colors">
             Contact Us <ArrowRight size={20} />

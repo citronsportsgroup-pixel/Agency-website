@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Citron Sports Group | Premier Football Agency",
+  title: "Citron Sports Management Group | Premier Football Agency",
   description: "A premier football agency dedicated to elevating careers, building legacies, and shaping the future of football worldwide.",
 };
 

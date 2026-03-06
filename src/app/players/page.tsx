@@ -47,7 +47,7 @@ function PlayersContent() {
     <>
       <PageHero
         title="Our Players"
-        subtitle="Discover the talented footballers represented by Citron Sports Group across the globe."
+        subtitle="Discover the talented footballers represented by Citron Sports Management Group across the globe."
         backgroundImage="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=1920&h=600&fit=crop"
       />
 

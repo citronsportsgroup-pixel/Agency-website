@@ -26,7 +26,7 @@ export default function ContactPage() {
     <>
       <PageHero
         title="Contact Us"
-        subtitle="Get in touch with Citron Sports Group. We are here to help players, clubs, and partners."
+        subtitle="Get in touch with Citron Sports Management Group. We are here to help players, clubs, and partners."
         backgroundImage="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=1920&h=600&fit=crop"
       />
 

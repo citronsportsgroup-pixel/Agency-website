@@ -113,7 +113,7 @@ export default function AcademyPage() {
               <ul className="space-y-4">
                 {[
                   "Access to professional coaching and training facilities",
-                  "Direct pathway to representation by Citron Sports Group",
+                  "Direct pathway to representation by Citron Sports Management Group",
                   "Exposure to top clubs and scouts worldwide",
                   "Comprehensive support including education and wellbeing",
                   "Proven track record of developing professional players",

@@ -10,12 +10,12 @@ export default function TermsOfServicePage() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">1. Acceptance of Terms</h2>
           <p className="text-gray-600 mb-4">
-            By accessing and using the Citron Sports Group website and services, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
+            By accessing and using the Citron Sports Management Group website and services, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our services.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. Services</h2>
           <p className="text-gray-600 mb-4">
-            Citron Sports Group provides football agency services including but not limited to: player representation, contract negotiation, transfer management, career planning, brand management, and legal advisory services. The specific terms of engagement for these services are detailed in individual client agreements.
+            Citron Sports Management Group provides football agency services including but not limited to: player representation, contract negotiation, transfer management, career planning, brand management, and legal advisory services. The specific terms of engagement for these services are detailed in individual client agreements.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">3. Website Use</h2>
@@ -29,17 +29,17 @@ export default function TermsOfServicePage() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">4. Intellectual Property</h2>
           <p className="text-gray-600 mb-4">
-            All content on this website, including text, graphics, logos, images, and software, is the property of Citron Sports Group or its content suppliers and is protected by international copyright and intellectual property laws.
+            All content on this website, including text, graphics, logos, images, and software, is the property of Citron Sports Management Group or its content suppliers and is protected by international copyright and intellectual property laws.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">5. Client Agreements</h2>
           <p className="text-gray-600 mb-4">
-            Representation of players by Citron Sports Group is governed by separate, detailed client agreements. These Terms of Service apply to general website usage and do not replace any specific contractual agreements between Citron Sports Group and its clients.
+            Representation of players by Citron Sports Management Group is governed by separate, detailed client agreements. These Terms of Service apply to general website usage and do not replace any specific contractual agreements between Citron Sports Management Group and its clients.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">6. Limitation of Liability</h2>
           <p className="text-gray-600 mb-4">
-            Citron Sports Group shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our website or services, except where required by applicable law.
+            Citron Sports Management Group shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of our website or services, except where required by applicable law.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">7. Governing Law</h2>

@@ -18,7 +18,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        title="About Citron Sports Group"
+        title="About Citron Sports Management Group"
         subtitle="A premier football agency dedicated to elevating careers, building legacies, and shaping the future of football."
         backgroundImage="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1920&h=600&fit=crop"
       />
@@ -31,7 +31,7 @@ export default function AboutPage() {
               <h2 className="text-3xl font-bold text-gray-900 mb-6">Agency Overview</h2>
               <div className="w-20 h-1 bg-accent rounded-full mb-6" />
               <p className="text-gray-600 mb-4">
-                Founded in 2005, Citron Sports Group has grown to become one of the most respected football agencies in the world. We represent over 200 professional footballers across 30+ countries, with a combined transfer portfolio exceeding &euro;2 billion.
+                Founded in 2005, Citron Sports Management Group has grown to become one of the most respected football agencies in the world. We represent over 200 professional footballers across 30+ countries, with a combined transfer portfolio exceeding &euro;2 billion.
               </p>
               <p className="text-gray-600 mb-4">
                 Our approach is built on trust, transparency, and an unwavering commitment to our clients&apos; success. We don&apos;t just negotiate contracts &mdash; we build careers, protect interests, and create lasting legacies.
@@ -82,7 +82,7 @@ export default function AboutPage() {
       {/* Leadership Team */}
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="Leadership Team" subtitle="Meet the experienced professionals who drive Citron Sports Group forward." />
+          <SectionHeading title="Leadership Team" subtitle="Meet the experienced professionals who drive Citron Sports Management Group forward." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {leadership.map((member) => (
               <div key={member.name} className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow group">
@@ -154,7 +154,7 @@ export default function AboutPage() {
       {/* Careers */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <SectionHeading title="Careers at Citron Sports Group" subtitle="Join our team of passionate professionals shaping the future of football." />
+          <SectionHeading title="Careers at Citron Sports Management Group" subtitle="Join our team of passionate professionals shaping the future of football." />
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10">
             {[
               { icon: Users, title: "Collaborative Culture", desc: "Work alongside industry experts in a dynamic, supportive environment." },

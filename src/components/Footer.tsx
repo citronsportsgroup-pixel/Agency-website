@@ -11,7 +11,7 @@ export default function Footer() {
               <div className="w-9 h-9 bg-accent rounded-full flex items-center justify-center font-bold text-primary text-sm">
                 CS
               </div>
-              <span className="text-lg font-bold text-white">Citron Sports Group</span>
+              <span className="text-lg font-bold text-white">Citron Sports Management Group</span>
             </div>
             <p className="text-sm text-gray-400 mb-6">
               A premier football agency dedicated to elevating careers, building legacies, and shaping the future of football worldwide.
@@ -92,7 +92,7 @@ export default function Footer() {
       <div className="border-t border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-gray-500">
-            &copy; {new Date().getFullYear()} Citron Sports Group. All rights reserved.
+            &copy; {new Date().getFullYear()} Citron Sports Management Group. All rights reserved.
           </p>
           <div className="flex gap-6 text-xs text-gray-500">
             <Link href="/privacy-policy" className="hover:text-accent transition-colors">

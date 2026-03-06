@@ -58,7 +58,7 @@ export default function Home() {
               <span className="text-accent">Building Legacies.</span>
             </h1>
             <p className="text-lg sm:text-xl text-gray-300 mb-8 max-w-2xl animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-              Citron Sports Group is a world-class football agency representing elite and emerging talent across the globe. We build champions on and off the pitch.
+              Citron Sports Management Group is a world-class football agency representing elite and emerging talent across the globe. We build champions on and off the pitch.
             </p>
             <div className="flex flex-wrap gap-4 animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
               <Link href="/players" className="inline-flex items-center gap-2 bg-accent text-primary px-6 py-3 rounded-lg font-semibold hover:bg-accent-light transition-colors">
@@ -89,7 +89,7 @@ export default function Home() {
       {/* Featured Players */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="Featured Players" subtitle="Meet some of our world-class athletes represented by Citron Sports Group." />
+          <SectionHeading title="Featured Players" subtitle="Meet some of our world-class athletes represented by Citron Sports Management Group." />
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredPlayers.map((player) => (
               <PlayerCard key={player.id} player={player} />
@@ -129,7 +129,7 @@ export default function Home() {
       {/* Latest News */}
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="Latest News" subtitle="Stay updated with the latest from Citron Sports Group." />
+          <SectionHeading title="Latest News" subtitle="Stay updated with the latest from Citron Sports Management Group." />
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {latestNews.map((item) => (
               <article key={item.id} className="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow group">

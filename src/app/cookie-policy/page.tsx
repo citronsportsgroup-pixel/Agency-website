@@ -14,7 +14,7 @@ export default function CookiePolicyPage() {
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">2. How We Use Cookies</h2>
-          <p className="text-gray-600 mb-4">Citron Sports Group uses cookies for the following purposes:</p>
+          <p className="text-gray-600 mb-4">Citron Sports Management Group uses cookies for the following purposes:</p>
           <ul className="list-disc pl-6 space-y-2 text-gray-600 mb-4">
             <li><strong>Essential Cookies:</strong> Required for the website to function properly, including navigation and access to secure areas.</li>
             <li><strong>Performance Cookies:</strong> Help us understand how visitors interact with our website by collecting anonymous information.</li>

@@ -54,7 +54,7 @@ export default function SuccessStoriesPage() {
 
   const testimonials = [
     {
-      quote: "Citron Sports Group transformed my career. Their guidance and negotiation skills secured a move I never thought possible. They truly care about their players.",
+      quote: "Citron Sports Management Group transformed my career. Their guidance and negotiation skills secured a move I never thought possible. They truly care about their players.",
       name: "Marcos Silva",
       role: "FC Barcelona",
       image: "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=100&h=100&fit=crop",
@@ -66,7 +66,7 @@ export default function SuccessStoriesPage() {
       image: "https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=100&h=100&fit=crop",
     },
     {
-      quote: "As a young player from Nigeria, Citron Sports Group gave me the platform and support to pursue my dream in European football. I am forever grateful.",
+      quote: "As a young player from Nigeria, Citron Sports Management Group gave me the platform and support to pursue my dream in European football. I am forever grateful.",
       name: "Yusuf Okafor",
       role: "Ajax Amsterdam",
       image: "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=100&h=100&fit=crop",
@@ -143,7 +143,7 @@ export default function SuccessStoriesPage() {
       {/* Testimonials */}
       <section className="py-20 bg-primary">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionHeading title="What Our Players Say" subtitle="Hear directly from the athletes who trust Citron Sports Group with their careers." light />
+          <SectionHeading title="What Our Players Say" subtitle="Hear directly from the athletes who trust Citron Sports Management Group with their careers." light />
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {testimonials.map((testimonial) => (
               <div key={testimonial.name} className="bg-white/10 backdrop-blur-sm rounded-xl p-8 hover:bg-white/15 transition-colors">

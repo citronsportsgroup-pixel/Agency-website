@@ -42,7 +42,7 @@ export default function Navbar() {
               CS
             </div>
             <span className="text-lg font-bold tracking-tight hidden sm:block">
-              Citron Sports Group
+              Citron Sports Management Group
             </span>
           </Link>
 

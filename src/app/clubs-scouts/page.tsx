@@ -22,7 +22,7 @@ export default function ClubsScoutsPage() {
     { icon: Users, title: "Available Players", desc: "Browse our roster of players currently available for transfer, loan, or free agent signings." },
     { icon: Search, title: "Recruitment Services", desc: "Leverage our global scouting network to find the perfect player for your team's needs." },
     { icon: Database, title: "Scout Database Access", desc: "Access our comprehensive database of player profiles, statistics, and performance analytics." },
-    { icon: Handshake, title: "Partnership Opportunities", desc: "Explore strategic partnerships with Citron Sports Group for long-term recruitment solutions." },
+    { icon: Handshake, title: "Partnership Opportunities", desc: "Explore strategic partnerships with Citron Sports Management Group for long-term recruitment solutions." },
   ];
 
   return (

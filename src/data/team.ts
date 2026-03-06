@@ -10,7 +10,7 @@ export const leadership: TeamMember[] = [
     name: "Ricardo Fontaine",
     role: "Founder & CEO",
     image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
-    bio: "With over 25 years of experience in professional football management, Ricardo founded Citron Sports Group with a vision to revolutionize player representation. A former licensed FIFA agent, he has facilitated over €2 billion in career transfers.",
+    bio: "With over 25 years of experience in professional football management, Ricardo founded Citron Sports Management Group with a vision to revolutionize player representation. A former licensed FIFA agent, he has facilitated over €2 billion in career transfers.",
   },
   {
     name: "Elena Vasquez",
